@@ -2,9 +2,9 @@
 
 Repositorio oficial de distribución de parches y versiones para clientes.
 
-- **Última versión:** v2.8.6
+- **Última versión:** v2.8.7
 - **Fecha:** 2026-12-28
-- **Notas de lanzamiento:** NEXOR Universal v2.8.6: sin botones de licencias en clientes y soporte directo para Nelson
+- **Notas de lanzamiento:** NEXOR Universal v2.8.7: codigo completamente limpio sin Generador de Licencias
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.
