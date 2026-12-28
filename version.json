@@ -1,9 +1,9 @@
 {
-  "version": "2.8.11",
+  "version": "2.8.12",
   "fecha": "2026-12-28",
   "canal": "produccion",
   "repositorio": "davaloc82/creador-videos-releases",
   "url_servidor_versiones": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/version.json",
   "download_url": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/update_patch.zip",
-  "novedades": "NEXOR Universal v2.8.11: corrige escape de rutas Windows al cargar y generar guiones IA en nichos replicados y Opus Clipper"
+  "novedades": "NEXOR Universal v2.8.12: adaptacion determinista sincronizada para Habla Conmigo aun sin Gemini API y sin fallback al demo"
 }
