@@ -2,9 +2,9 @@
 
 Repositorio oficial de distribución de parches y versiones para clientes.
 
-- **Última versión:** v2.8.10
+- **Última versión:** v2.8.11
 - **Fecha:** 2026-12-28
-- **Notas de lanzamiento:** NEXOR Universal v2.8.10: reinicio automatico tras auto-actualizacion en arranque y contador dinamico en Estilos 3D
+- **Notas de lanzamiento:** NEXOR Universal v2.8.11: corrige escape de rutas Windows al cargar y generar guiones IA en nichos replicados y Opus Clipper
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.
