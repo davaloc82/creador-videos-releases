@@ -2,9 +2,9 @@
 
 Repositorio oficial de distribución de parches y versiones para clientes.
 
-- **Última versión:** v2.8.3
+- **Última versión:** v2.8.4
 - **Fecha:** 2026-12-28
-- **Notas de lanzamiento:** NEXOR Universal v2.8.3: nichos exclusivos fuera del catalogo de 132 plantillas y sincronizados directo en Mis Canales del cliente autorizado
+- **Notas de lanzamiento:** NEXOR Universal v2.8.4: autorizacion por equipo y correo, y boton de activar licencia en el panel
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.

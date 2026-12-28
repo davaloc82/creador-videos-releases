@@ -1,9 +1,9 @@
 {
-  "version": "2.8.3",
+  "version": "2.8.4",
   "fecha": "2026-12-28",
   "canal": "produccion",
   "repositorio": "davaloc82/creador-videos-releases",
   "url_servidor_versiones": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/version.json",
   "download_url": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/update_patch.zip",
-  "novedades": "NEXOR Universal v2.8.3: nichos exclusivos fuera del catalogo de 132 plantillas y sincronizados directo en Mis Canales del cliente autorizado"
+  "novedades": "NEXOR Universal v2.8.4: autorizacion por equipo y correo, y boton de activar licencia en el panel"
 }
