@@ -1,9 +1,9 @@
 {
-  "version": "2.8.0",
-  "fecha": "2026-12-26",
+  "version": "2.8.1",
+  "fecha": "2026-12-28",
   "canal": "produccion",
   "repositorio": "davaloc82/creador-videos-releases",
   "url_servidor_versiones": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/version.json",
   "download_url": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/update_patch.zip",
-  "novedades": "Habla Conmigo English Academy, Explainer 3D, mejoras de portadas 9:16 y auto-actualizacion estable"
+  "novedades": "NEXOR Universal v2.8.1: separacion estricta Cliente vs Master, sin Generador de Licencias en clientes, incluye Habla Conmigo English Academy y mejoras de voz/UI"
 }
