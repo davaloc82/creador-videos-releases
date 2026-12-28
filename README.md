@@ -4,7 +4,7 @@ Repositorio oficial de distribución de parches y versiones para clientes.
 
 - **Última versión:** v2.8.1
 - **Fecha:** 2026-12-28
-- **Notas de lanzamiento:** NEXOR Universal v2.8.1: separacion estricta Cliente vs Master, sin Generador de Licencias en clientes, incluye Habla Conmigo English Academy y mejoras de voz/UI
+- **Notas de lanzamiento:** NEXOR Universal v2.8.1: codigo limpio desde Generador_Universal, sin nichos privados ni generador de licencias, con Habla Conmigo English Academy y mejoras de voz/UI
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.
