@@ -1,9 +1,9 @@
 {
-  "version": "2.8.21",
+  "version": "2.8.22",
   "fecha": "2026-12-29",
   "canal": "produccion",
   "repositorio": "davaloc82/creador-videos-releases",
   "url_servidor_versiones": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/version.json",
   "download_url": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/update_patch.zip",
-  "novedades": "NEXOR Universal v2.8.21: ajuste responsivo en filas y barra de progreso de Quiz Habla Conmigo"
+  "novedades": "NEXOR Universal v2.8.22: nuevo estilo #135 Librería Universal Promo Libros 3D ( Open Library) y anti-borrosidad"
 }

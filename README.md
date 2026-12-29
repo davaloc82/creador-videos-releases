@@ -2,9 +2,9 @@
 
 Repositorio oficial de distribución de parches y versiones para clientes.
 
-- **Última versión:** v2.8.21
+- **Última versión:** v2.8.22
 - **Fecha:** 2026-12-29
-- **Notas de lanzamiento:** NEXOR Universal v2.8.21: ajuste responsivo en filas y barra de progreso de Quiz Habla Conmigo
+- **Notas de lanzamiento:** NEXOR Universal v2.8.22: nuevo estilo #135 Librería Universal Promo Libros 3D ( Open Library) y anti-borrosidad
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.
