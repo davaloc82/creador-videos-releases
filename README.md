@@ -2,9 +2,9 @@
 
 Repositorio oficial de distribución de parches y versiones para clientes.
 
-- **Última versión:** v2.8.22
+- **Última versión:** v2.8.23
 - **Fecha:** 2026-12-29
-- **Notas de lanzamiento:** NEXOR Universal v2.8.22: nuevo estilo #135 Librería Universal Promo Libros 3D ( Open Library) y anti-borrosidad
+- **Notas de lanzamiento:** NEXOR Universal v2.8.23: Librería Universal 3D mejorada a edición dinámica de 5 escenas interactivas sincronizadas con voz
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.
