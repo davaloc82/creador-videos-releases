@@ -2,9 +2,9 @@
 
 Repositorio oficial de distribución de parches y versiones para clientes.
 
-- **Última versión:** v2.8.19
-- **Fecha:** 2026-12-28
-- **Notas de lanzamiento:** NEXOR Universal v2.8.19: zona segura Facebook/Instagram en carruseles 4:5 y 1:1 con titular centrado en portada
+- **Última versión:** v2.8.20
+- **Fecha:** 2026-12-29
+- **Notas de lanzamiento:** NEXOR Universal v2.8.20: nuevo estilo exclusivo #134 Habla Conmigo English Quiz con 3 ediciones rotativas y reloj 3s sincronizado
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.
