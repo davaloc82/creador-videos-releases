@@ -1,9 +1,9 @@
 {
-  "version": "2.8.25",
+  "version": "2.8.26",
   "fecha": "2026-12-30",
   "canal": "produccion",
   "repositorio": "davaloc82/creador-videos-releases",
   "url_servidor_versiones": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/version.json",
   "download_url": "https://raw.githubusercontent.com/davaloc82/creador-videos-releases/main/update_patch.zip",
-  "novedades": "Libros Virales HN exclusivo para Nelson Martinez: 5 estilos visuales rotativos, paletas claras/oscuras con colores de logo y portada, pedestal 3D PBR, musica y SFX  y miniaturas automaticas"
+  "novedades": "Quiz de 10 niveles integrado dentro de #133 Habla Conmigo · English Academy (sin duplicar nicho en catálogo)"
 }

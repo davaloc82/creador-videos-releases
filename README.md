@@ -2,9 +2,9 @@
 
 Repositorio oficial de distribución de parches y versiones para clientes.
 
-- **Última versión:** v2.8.25
+- **Última versión:** v2.8.26
 - **Fecha:** 2026-12-30
-- **Notas de lanzamiento:** Libros Virales HN exclusivo para Nelson Martinez: 5 estilos visuales rotativos, paletas claras/oscuras con colores de logo y portada, pedestal 3D PBR, musica y SFX  y miniaturas automaticas
+- **Notas de lanzamiento:** Quiz de 10 niveles integrado dentro de #133 Habla Conmigo · English Academy (sin duplicar nicho en catálogo)
 
 ## Archivos de distribución:
 - `version.json`: Manifiesto de versión para detección automática.
